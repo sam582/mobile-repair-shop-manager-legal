@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Repair Shop Manager — Legal &amp; Support</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #2dd4bf;
+        --accent-soft: rgba(45, 212, 191, 0.14);
+        --border: #1e293b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">Android App • Legal &amp; Support</span>
+      <h1>Mobile Repair Shop Manager</h1>
+      <p>
+        Offline-first workshop management for mobile repair shops: repair job cards, used-phone buyback records,
+        customer history, A4 PDF invoices, profit analytics, and optional private Google Drive backups.
+      </p>
+      <p style="margin-bottom: 0;">
+        <strong>Developer / Publisher:</strong> Vibrax Tech<br />
+        <strong>Support Email:</strong> <a href="mailto:arcgadgetss@gmail.com">arcgadgetss@gmail.com</a>
+      </p>
+    </section>
+
+    <div class="grid">
+      <a class="card" href="./privacy-policy.html">
+        <h2>Privacy Policy &rarr;</h2>
+        <p>How local shop records, camera permissions, Google Drive backups, ads, and Play Billing data are handled.</p>
+      </a>
+      <a class="card" href="./terms-of-use.html">
+        <h2>Terms of Use &rarr;</h2>
+        <p>App usage terms, local backup responsibility, and Remove Ads subscription / lifetime purchase terms.</p>
+      </a>
+    </div>
+
+    <footer>
+      &copy; 2026 Vibrax Tech &bull; Mobile Repair Shop Manager (<code>com.repairshop.manager</code>)
+    </footer>
+  </main>
+</body>
+</html>
